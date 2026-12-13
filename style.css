@@ -1,0 +1,155 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #f0f7ff;
+    color: #3c3c3c;
+}
+
+/* Navbar Atas Ala Aplikasi Belajar */
+.navbar {
+    background-color: #ffffff;
+    color: #1cb0f6;
+    padding: 15px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #d0e4ff;
+    font-weight: 800;
+}
+
+.navbar a {
+    color: #1cb0f6;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* Wadah Konten Utama */
+.container {
+    max-width: 680px;
+    margin: 28px auto;
+    padding: 0 18px;
+}
+
+/* Kartu Putih Bertepi Tebal Khas Duolingo (Tanpa Animasi) */
+.box {
+    background-color: #ffffff;
+    border: 2px solid #d0e4ff;
+    border-bottom: 5px solid #d0e4ff;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 18px;
+}
+
+/* Form & Input Membulat */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #4b4b4b;
+}
+
+input[type="text"],
+input[type="password"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px solid #d0e4ff;
+    border-radius: 12px;
+    font-size: 15px;
+    background-color: #f8fbff;
+    outline: none;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #1cb0f6;
+    background-color: #ffffff;
+}
+
+/* Tombol Biru Khas Duolingo (Tebal di Bawah, Tanpa Animasi Berlebihan) */
+.btn {
+    display: inline-block;
+    background-color: #1cb0f6;
+    color: #ffffff;
+    padding: 12px 20px;
+    border: none;
+    border-bottom: 4px solid #1899d6;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: #2bc0ff;
+}
+
+.btn-secondary {
+    background-color: #8492a6;
+    border-bottom-color: #68768a;
+}
+
+.btn-danger {
+    background-color: #ff4b4b;
+    border-bottom-color: #d32f2f;
+}
+
+/* Tabel Rapi untuk Daftar Level & Admin */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    margin-top: 14px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid #d0e4ff;
+    padding: 12px 14px;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background-color: #e3f2fd;
+    color: #0b6bcb;
+    font-weight: 800;
+}
+
+/* Kotak Notifikasi */
+.alert-error {
+    background-color: #ffdfe0;
+    color: #ea2b2b;
+    border: 2px solid #ffb2b2;
+    padding: 12px 14px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.alert-success {
+    background-color: #ddf4ff;
+    color: #0b6bcb;
+    border: 2px solid #91caff;
+    padding: 12px 14px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    font-weight: bold;
+}
