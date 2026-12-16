@@ -9,7 +9,6 @@ body {
     color: #3c3c3c;
 }
 
-/* Navbar Atas Ala Aplikasi Belajar */
 .navbar {
     background-color: #ffffff;
     color: #1cb0f6;
@@ -27,14 +26,12 @@ body {
     font-weight: 700;
 }
 
-/* Wadah Konten Utama */
 .container {
     max-width: 680px;
     margin: 28px auto;
     padding: 0 18px;
 }
 
-/* Kartu Putih Bertepi Tebal Khas Duolingo (Tanpa Animasi) */
 .box {
     background-color: #ffffff;
     border: 2px solid #d0e4ff;
@@ -44,7 +41,6 @@ body {
     margin-bottom: 18px;
 }
 
-/* Form & Input Membulat */
 .form-group {
     margin-bottom: 15px;
 }
@@ -78,7 +74,6 @@ textarea:focus {
     background-color: #ffffff;
 }
 
-/* Tombol Biru Khas Duolingo (Tebal di Bawah, Tanpa Animasi Berlebihan) */
 .btn {
     display: inline-block;
     background-color: #1cb0f6;
@@ -108,7 +103,6 @@ textarea:focus {
     border-bottom-color: #d32f2f;
 }
 
-/* Tabel Rapi untuk Daftar Level & Admin */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -131,7 +125,6 @@ th {
     font-weight: 800;
 }
 
-/* Kotak Notifikasi */
 .alert-error {
     background-color: #ffdfe0;
     color: #ea2b2b;
